@@ -46,7 +46,7 @@ Paste the Chinese privacy URL into **App Privacy** / **Privacy Policy URL**:
 https://inbeat-tech.github.io/inbeat-privacy/
 ```
 
-Contact email used in the pages: `forever.fantasy27@gmail.com` (update in the HTML if you prefer a dedicated address).
+Contact email: `contact@inbeat.cn`.
 
 ## Local preview
 
