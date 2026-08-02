@@ -6,10 +6,10 @@ Static privacy policy and terms for App Store / Google Play listings.
 
 | Page | URL |
 |------|-----|
-| Privacy (ZH) | https://sfantasy.github.io/inbeat-privacy/ |
-| Terms (ZH) | https://sfantasy.github.io/inbeat-privacy/terms.html |
-| Privacy (EN) | https://sfantasy.github.io/inbeat-privacy/en/ |
-| Terms (EN) | https://sfantasy.github.io/inbeat-privacy/en/terms.html |
+| Privacy (ZH) | https://inbeat-tech.github.io/inbeat-privacy/ |
+| Terms (ZH) | https://inbeat-tech.github.io/inbeat-privacy/terms.html |
+| Privacy (EN) | https://inbeat-tech.github.io/inbeat-privacy/en/ |
+| Terms (EN) | https://inbeat-tech.github.io/inbeat-privacy/en/terms.html |
 
 ## Enable GitHub Pages
 
@@ -28,12 +28,11 @@ cd ~/repos/inbeat-privacy
 ./publish.sh
 ```
 
-**Without `gh`:** create an empty public repo named `inbeat-privacy` under
-`SFantasy` on github.com, then:
+**Without `gh`:**
 
 ```bash
 cd ~/repos/inbeat-privacy
-git remote add origin git@github.com:SFantasy/inbeat-privacy.git
+git remote set-url origin git@github.com:inbeat-tech/inbeat-privacy.git
 git push -u origin main
 ```
 
@@ -44,7 +43,7 @@ Then GitHub → **Settings** → **Pages** → Deploy from branch → `main` / `
 Paste the Chinese privacy URL into **App Privacy** / **Privacy Policy URL**:
 
 ```text
-https://sfantasy.github.io/inbeat-privacy/
+https://inbeat-tech.github.io/inbeat-privacy/
 ```
 
 Contact email used in the pages: `forever.fantasy27@gmail.com` (update in the HTML if you prefer a dedicated address).
