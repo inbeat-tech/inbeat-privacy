@@ -13,9 +13,31 @@ Static privacy policy and terms for App Store / Google Play listings.
 
 ## Enable GitHub Pages
 
-1. Push this repo to `SFantasy/inbeat-privacy`.
-2. GitHub → **Settings** → **Pages**.
-3. Source: **Deploy from a branch** → `main` → `/ (root)` → Save.
+`gh` on this machine lives at `~/.local/bin/gh` (often not on PATH because that
+line is commented in `~/.zshrc`). Use the full path, or:
+
+```bash
+export PATH="$HOME/.local/bin:$PATH"
+```
+
+Then:
+
+```bash
+gh auth login -h github.com -p ssh -w
+cd ~/repos/inbeat-privacy
+./publish.sh
+```
+
+**Without `gh`:** create an empty public repo named `inbeat-privacy` under
+`SFantasy` on github.com, then:
+
+```bash
+cd ~/repos/inbeat-privacy
+git remote add origin git@github.com:SFantasy/inbeat-privacy.git
+git push -u origin main
+```
+
+Then GitHub → **Settings** → **Pages** → Deploy from branch → `main` / `(root)`.
 
 ## App Store Connect
 
